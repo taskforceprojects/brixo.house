@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nearby Traders | Brixa</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand"><span class="brand-mark">BX</span><span class="brand-text"><strong>Brixa</strong></span></a>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="materials.html">Materials</a>
+        <a href="rates.html">Market Rates</a>
+        <a href="traders.html" class="active">Nearby Traders</a>
+      </nav>
+      <div class="nav-actions">
+        <button type="button" class="btn-theme" id="themeBtn" onclick="toggleTheme()">🌙 Dark</button>
+        <button type="button" class="burger" onclick="toggleNav()">☰</button>
+      </div>
+    </div>
+  </header>
+  <main class="container section">
+    <div class="section-head">
+      <div><h1>Verified Nearby Traders (नज़दीकी दुकानदार)</h1><p class="muted">Filter by district, call directly, or open Google Maps link.</p></div>
+      <div class="filters-row">
+        <select id="traderDistrictFilter" onchange="renderTradersPage()"></select>
+      </div>
+    </div>
+    <div class="traders-grid" id="tradersPageGrid"></div>
+  </main>
+  <footer class="footer"><div class="container footer-inner"><strong>Brixa</strong><span>© 2026</span></div></footer>
+  <script src="locations.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

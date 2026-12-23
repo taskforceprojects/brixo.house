@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Market Rates | Brixa</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand"><span class="brand-mark">BX</span><span class="brand-text"><strong>Brixa</strong></span></a>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="materials.html">Materials</a>
+        <a href="rates.html" class="active">Market Rates</a>
+        <a href="traders.html">Nearby Traders</a>
+      </nav>
+      <div class="nav-actions">
+        <button type="button" class="btn-theme" id="themeBtn" onclick="toggleTheme()">🌙 Dark</button>
+        <button type="button" class="burger" onclick="toggleNav()">☰</button>
+      </div>
+    </div>
+  </header>
+  <main class="container section">
+    <div class="panel">
+      <div class="panel-head">
+        <div><h1 id="ratesHeading">Market Rates</h1><p class="muted">Filter by district or material.</p></div>
+        <div class="filters-row">
+          <select id="ratesDistrictFilter" onchange="renderRatesPage()"></select>
+          <select id="ratesMaterialFilter" onchange="renderRatesPage()"></select>
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table class="rates-table">
+          <thead><tr><th>Material</th><th>District</th><th>Price Range</th><th>Unit</th><th>Last Updated</th></tr></thead>
+          <tbody id="ratesPageBody"></tbody>
+        </table>
+      </div>
+    </div>
+  </main>
+  <footer class="footer"><div class="container footer-inner"><strong>Brixa</strong><span>© 2026</span></div></footer>
+  <script src="locations.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
